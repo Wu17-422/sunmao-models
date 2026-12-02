@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>榫卯新语 · 三个榫卯交互模型</title>
+<title>榫卯新语 · 三维交互模型合集</title>
 <style>
   html,body{margin:0;background:radial-gradient(120% 80% at 50% 0%,#15100b 0%,#0a0806 70%);color:#e8dccb;}
   body{padding:26px 18px 44px;}
@@ -11,7 +11,8 @@
   h1{font:600 22px/1.4 "Microsoft YaHei",system-ui,sans-serif;letter-spacing:.06em;color:#e7c79a;margin:0 0 6px;}
   .tip{font:13px/1.8 "Microsoft YaHei",system-ui,sans-serif;color:#a2907a;margin:0 0 22px;}
   .tip b{color:#d9a05b;font-weight:500;}
-  .card{background:#12100c;border:1px solid #2b2419;border-radius:12px;overflow:hidden;margin:0 0 26px;}
+  .sec{font:600 14px/1.4 "Microsoft YaHei",system-ui,sans-serif;color:#b89b78;letter-spacing:.14em;margin:26px 0 12px;text-transform:uppercase;}
+  .card{background:#12100c;border:1px solid #2b2419;border-radius:12px;overflow:hidden;margin:0 0 22px;}
   .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid #2b2419;}
   .bar h2{font:600 16px/1.4 "Microsoft YaHei",system-ui,sans-serif;margin:0;color:#e7c79a;letter-spacing:.05em;}
   .bar a{font:12px/1 "Segoe UI",system-ui,sans-serif;color:#0c0a07;background:#d9a05b;text-decoration:none;padding:7px 12px;border-radius:7px;}
@@ -21,22 +22,37 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>榫卯新语 · 三个榫卯交互模型</h1>
-  <p class="tip">拖拽<b>旋转</b> · 滚轮<b>缩放</b> · 底部「<b>爆炸图</b>」按钮或滑杆做<b>拆解展示</b>。每个模型都是独立单文件，可单独嵌入 iframe。</p>
+  <h1>榫卯新语 · 三维交互模型合集</h1>
+  <p class="tip">拖拽<b>旋转</b> · 滚轮<b>缩放</b> · 榫卯模型底部可切「<b>爆炸图</b>」做拆解展示。每个模型都是独立单文件，可单独嵌入 iframe。</p>
 
+  <div class="sec">建筑</div>
+  <div class="card">
+    <div class="bar"><h2>应县木塔</h2><a href="pagoda.html" target="_blank" rel="noopener">单独打开</a></div>
+    <iframe src="pagoda.html" title="应县木塔" loading="lazy" allowfullscreen></iframe>
+  </div>
+
+  <div class="sec">榫卯构造</div>
   <div class="card">
     <div class="bar"><h2>十字半榫</h2><a href="cross.html" target="_blank" rel="noopener">单独打开</a></div>
     <iframe src="cross.html" title="十字半榫" loading="lazy" allowfullscreen></iframe>
   </div>
-
   <div class="card">
     <div class="bar"><h2>燕尾榫</h2><a href="dovetail.html" target="_blank" rel="noopener">单独打开</a></div>
     <iframe src="dovetail.html" title="燕尾榫" loading="lazy" allowfullscreen></iframe>
   </div>
-
   <div class="card">
     <div class="bar"><h2>馒头榫</h2><a href="mushroom.html" target="_blank" rel="noopener">单独打开</a></div>
     <iframe src="mushroom.html" title="馒头榫" loading="lazy" allowfullscreen></iframe>
+  </div>
+
+  <div class="sec">家具</div>
+  <div class="card">
+    <div class="bar"><h2>云拱小几</h2><a href="yungong.html" target="_blank" rel="noopener">单独打开</a></div>
+    <iframe src="yungong.html" title="云拱小几" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <div class="card">
+    <div class="bar"><h2>交棂矮柜</h2><a href="jiaoling.html" target="_blank" rel="noopener">单独打开</a></div>
+    <iframe src="jiaoling.html" title="交棂矮柜" loading="lazy" allowfullscreen></iframe>
   </div>
 </div>
 </body>
